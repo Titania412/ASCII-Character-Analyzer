@@ -12,4 +12,5 @@ Website: https://obi.kean.edu/~choiti@kean.edu/CPS3525/project1.html
 <img width="535" height="213" alt="Screenshot 2025-09-08 205116" src="https://github.com/user-attachments/assets/d7f69ed8-2cb9-46f0-a4fa-037586323367" />
 
 What it should do and looks like:
+
 <img width="495" height="922" alt="Screenshot 2025-09-08 205324" src="https://github.com/user-attachments/assets/83aff2ab-b6d1-4bf4-bb59-b24f7959defa" />
